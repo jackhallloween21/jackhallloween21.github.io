@@ -1,9 +1,21 @@
 {
   "subscriberCount": "111",
-  "viewCount": "38923",
-  "videoCount": "105",
-  "updatedAt": "2026-12-13T12:42:57.763Z",
+  "viewCount": "38924",
+  "videoCount": "107",
+  "updatedAt": "2026-12-14T07:32:39.997Z",
   "recentVideos": [
+    {
+      "videoId": "wGQP_SUkIcs",
+      "title": "AUTOPSY SIMULATOR Gameplay Walkthrough FULL GAME",
+      "publishedAt": "2026-12-14T04:30:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/wGQP_SUkIcs/hqdefault.jpg"
+    },
+    {
+      "videoId": "z851JnIU_Gs",
+      "title": "Supermarket Simulator: Manage Your Store Gameplay",
+      "publishedAt": "2026-12-14T02:28:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/z851JnIU_Gs/hqdefault.jpg"
+    },
     {
       "videoId": "WOdNLfFetw4",
       "title": "Supermarket Simulator: Manage Your Store Gameplay + Tried unlimited Money and Level Mod",
@@ -27,18 +39,6 @@
       "title": "Playing GTA V, III, Vice City , Counter Strike & Half-Life in a Browser is INSANE (choppy video)",
       "publishedAt": "2026-10-19T01:31:31Z",
       "thumbnail": "https://i.ytimg.com/vi/5t47OIE_VV0/hqdefault.jpg"
-    },
-    {
-      "videoId": "s2FcJU0IkrM",
-      "title": "Playing GTA V, III, Vice City & The Simpsons: Hit & Run in a Browser is INSANE",
-      "publishedAt": "2026-10-19T01:30:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/s2FcJU0IkrM/hqdefault.jpg"
-    },
-    {
-      "videoId": "Z8_uigDPEO8",
-      "title": "Low Budget Repairs Gameplay Walkthrough",
-      "publishedAt": "2026-10-12T14:10:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/Z8_uigDPEO8/hqdefault.jpg"
     }
   ],
   "topVideos": [
