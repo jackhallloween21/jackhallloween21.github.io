@@ -1,9 +1,15 @@
 {
   "subscriberCount": "111",
-  "viewCount": "38943",
-  "videoCount": "105",
-  "updatedAt": "2026-12-15T09:51:23.052Z",
+  "viewCount": "38945",
+  "videoCount": "108",
+  "updatedAt": "2026-12-16T05:45:16.047Z",
   "recentVideos": [
+    {
+      "videoId": "cNSOp4ryp6Q",
+      "title": "AUTOPSY SIMULATOR Final Part Gameplay Walkthrough FULL GAME",
+      "publishedAt": "2026-12-16T04:30:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/cNSOp4ryp6Q/hqdefault.jpg"
+    },
     {
       "videoId": "wGQP_SUkIcs",
       "title": "AUTOPSY SIMULATOR Gameplay Walkthrough FULL GAME",
@@ -33,12 +39,6 @@
       "title": "Gas N Cars | Full Game Walkthrough",
       "publishedAt": "2026-10-24T02:40:59Z",
       "thumbnail": "https://i.ytimg.com/vi/_wnRtWMMTxg/hqdefault.jpg"
-    },
-    {
-      "videoId": "5t47OIE_VV0",
-      "title": "Playing GTA V, III, Vice City , Counter Strike & Half-Life in a Browser is INSANE (choppy video)",
-      "publishedAt": "2026-10-19T01:31:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/5t47OIE_VV0/hqdefault.jpg"
     }
   ],
   "topVideos": [
