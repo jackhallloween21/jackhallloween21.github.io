@@ -1,8 +1,8 @@
 {
   "subscriberCount": "111",
-  "viewCount": "39039",
+  "viewCount": "39095",
   "videoCount": "108",
-  "updatedAt": "2026-12-22T00:15:28.134Z",
+  "updatedAt": "2026-12-22T13:44:44.796Z",
   "recentVideos": [
     {
       "videoId": "cNSOp4ryp6Q",
@@ -67,16 +67,16 @@
       "thumbnail": "https://i.ytimg.com/vi/S1PZOyWaDtE/hqdefault.jpg"
     },
     {
-      "videoId": "YTRT7b58N5Y",
-      "title": "Android Studio running #Android11 and Wear OS 9. Connect Android Devices with a watch Emulator #CMD",
-      "publishedAt": "2021-06-13T18:30:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/YTRT7b58N5Y/hqdefault.jpg"
-    },
-    {
       "videoId": "_wnRtWMMTxg",
       "title": "Gas N Cars | Full Game Walkthrough",
       "publishedAt": "2026-10-24T02:40:59Z",
       "thumbnail": "https://i.ytimg.com/vi/_wnRtWMMTxg/hqdefault.jpg"
+    },
+    {
+      "videoId": "YTRT7b58N5Y",
+      "title": "Android Studio running #Android11 and Wear OS 9. Connect Android Devices with a watch Emulator #CMD",
+      "publishedAt": "2021-06-13T18:30:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/YTRT7b58N5Y/hqdefault.jpg"
     }
   ]
 }
